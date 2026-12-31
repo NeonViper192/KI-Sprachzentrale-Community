@@ -44,6 +44,7 @@ def main() -> None:
     shutil.copyfile(ROOT / "LICENSE", BUNDLE / "Lizenzen/Projektlizenz.md")
     shutil.copyfile(ROOT / "NOTICE.txt", BUNDLE / "Lizenzen/Urheberhinweise.txt")
     shutil.copyfile(ROOT / "packaging/windows/Startanleitung.html", BUNDLE / "Startanleitung.html")
+    shutil.copytree(ROOT / "packaging/windows/Hilfe-Bilder", BUNDLE / "Hilfe-Bilder", dirs_exist_ok=True)
     shutil.copyfile(ROOT / "packaging/windows/Versionshinweise.html", BUNDLE / "Versionshinweise.html")
     print(write_manifest(BUNDLE, "Desktop-SHA256.txt"))
 

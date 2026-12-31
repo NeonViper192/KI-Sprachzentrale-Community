@@ -2,7 +2,7 @@
 
 ## Paket verwenden
 
-Das Paket entsteht unter `dist/Weitergabe/KI-Sprachzentrale-Pilot-0.1.17.zip`.
+Das Paket entsteht unter `dist/Weitergabe/KI-Sprachzentrale-Pilot-0.1.18.zip`.
 Es enthält das Setup, die Startanleitung, Versionshinweise, Prüfsummen und
 Komponentenhinweise. Die Installation benötigt Windows x64. Whisper und das
 gewählte Modell werden beim ersten Start nach Bestätigung heruntergeladen.

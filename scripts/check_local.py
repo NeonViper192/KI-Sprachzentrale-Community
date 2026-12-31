@@ -12,7 +12,10 @@ def main():
     env = os.environ.copy()
     env["QT_QPA_PLATFORM"] = "offscreen"
     # A short, unique path avoids Windows MAX_PATH in deep sandbox temp folders.
-    with tempfile.TemporaryDirectory(prefix=".check-", dir=ROOT) as temp:
+    # Deep checkout paths can exceed Windows MAX_PATH. An optional short writable
+    # directory lets developers keep test artifacts outside the checkout.
+    temp_root = os.environ.get("KISZ_TEST_TEMP_ROOT", ROOT)
+    with tempfile.TemporaryDirectory(prefix=".check-", dir=temp_root) as temp:
         commands = [
             [sys.executable, "-m", "compileall", "-q", "src", "tests", "packaging/windows"],
             [sys.executable, "-m", "ruff", "check", "src", "tests", "scripts", "packaging/windows/launch.py",

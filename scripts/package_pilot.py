@@ -53,6 +53,7 @@ def main() -> None:
     shutil.copy2(setup, output / setup.name)
     for name in ("Startanleitung.html", "Versionshinweise.html", "Testlizenz.txt"):
         shutil.copy2(bundle / name, output / name)
+    shutil.copytree(bundle / "Hilfe-Bilder", output / "Hilfe-Bilder")
     shutil.copy2(ROOT / "packaging/windows/Pilot-README.txt", output / "README.txt")
     shutil.copytree(bundle / "Lizenzen", output / "Lizenzen")
     files = sorted(p for p in output.rglob("*") if p.is_file())

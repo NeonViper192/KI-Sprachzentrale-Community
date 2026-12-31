@@ -1,8 +1,8 @@
-KI-Sprachzentrale 0.1.17
+KI-Sprachzentrale 0.1.18
 Windows-Kollegenpilot
 
 1. Startanleitung.html öffnen und die Herkunft des Setups prüfen.
-2. KI-Sprachzentrale-Setup-0.1.17.exe ausführen.
+2. KI-Sprachzentrale-Setup-0.1.18.exe ausführen.
 3. Beim ersten Start CPU-Modell wählen und den Download bestätigen.
 4. Mikrofon auswählen, Aufnahme und Vorlesen ausprobieren.
 

@@ -58,9 +58,11 @@ def test_panel_appends_synthetic_sections_without_sending(tmp_path, monkeypatch,
         assert len(panel.compact_preview.text()) <= 242
         assert panel.compact_preview.text().startswith("… ")
         assert not panel.compact_mic_button.isChecked()
+        assert panel.compact_mic_button.text() == "MIC AN"
         panel.recording = True
         panel.update_compact_state()
         assert panel.compact_mic_button.isChecked()
+        assert panel.compact_mic_button.text() == "MIC AUS"
         assert "ON AIR" in panel.compact_on_air.text()
         panel.recording = False
         panel.update_compact_state()

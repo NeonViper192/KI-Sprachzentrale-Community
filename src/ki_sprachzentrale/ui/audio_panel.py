@@ -516,7 +516,7 @@ class AudioPanel(QWidget):
         compact_layout.addWidget(compact_title)
         compact_row = QHBoxLayout()
         compact_row.addStretch()
-        self.compact_mic_button = QPushButton("🎙")
+        self.compact_mic_button = QPushButton("MIC AN")
         self.compact_mic_button.setObjectName("compactMic")
         self.compact_mic_button.setFixedSize(104, 104)
         self.compact_mic_button.setCheckable(True)
@@ -893,6 +893,7 @@ class AudioPanel(QWidget):
     def update_compact_state(self):
         active = self.recording
         self.compact_mic_button.setChecked(active)
+        self.compact_mic_button.setText("MIC AUS" if active else "MIC AN")
         self.compact_mic_button.setAccessibleName(
             "Mikrofon ausschalten" if active else "Mikrofon einschalten"
         )
@@ -1547,7 +1548,7 @@ class AudioPanel(QWidget):
             QLabel#compactOnAir { color:#b9c0c6; font-size:16px; font-weight:700; }
             QLabel#compactOnAir[recording="true"] { color:#d75b55; }
             QLabel#compactPreview { background:#303030; border:1px solid #80702c; border-radius:8px; padding:10px; }
-            QPushButton#compactMic { background:#202020; color:#FFD700; border:5px solid #484848; border-radius:52px; font-size:34px; }
+            QPushButton#compactMic { background:#202020; color:#FFD700; border:5px solid #484848; border-radius:52px; font-size:19px; font-weight:700; padding:0px; }
             QPushButton#compactMic:checked { background:#302b16; border:5px solid #FFD700; color:#FFD700; }
         """)
         self.waveform.accent = QColor(self.theme_commands)
@@ -1793,7 +1794,7 @@ class AudioPanel(QWidget):
             QTabBar::tab {{ min-height:42px; font-size:11px; font-weight:600; background:{self.theme_panel}; border:1px solid #66572c; color:#b9b9b9; padding:3px; }}
             QTabBar::tab:selected {{ border-bottom:3px solid {accent}; color:{accent}; background:{accent_dark}; }}
             QLabel#digitalReadout {{ background:#101010; color:{accent}; font:700 16px 'Consolas'; padding:7px; border:1px solid #80702c; border-radius:5px; }}
-            QPushButton#recordControl {{ background:#a51219; color:#ffffff; border:6px solid #555b60; border-radius:55px; padding:0px; font-weight:700; font-size:16px; }}
+            QPushButton#recordControl {{ background:#a51219; color:#ffffff; border:6px solid #555b60; border-radius:55px; padding:0px; font-weight:700; font-size:13px; }}
             QPushButton#recordControl:hover {{ background:#c21b22; border-color:#74797d; }}
             QPushButton#recordControl:checked {{ background:#e3262d; color:#ffffff; border-color:#a45a56; }}
             QPushButton#recordControl:disabled {{ background:#44282a; color:#b7a3a3; }}

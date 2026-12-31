@@ -9,10 +9,13 @@ separat heruntergeladen. Die Anleitung liegt in
 
 ## Windows installieren
 
-Den [Windows-Pilot 0.1.17](https://github.com/NeonViper192/KI-Sprachzentrale-Community/releases/tag/v0.1.17) herunterladen und entpacken.
+Den [Windows-Pilot 0.1.18](https://github.com/NeonViper192/KI-Sprachzentrale-Community/releases/tag/v0.1.18) herunterladen und entpacken.
 Die Startanleitung erklärt Installation, Mikrofonwahl und Modell-Download.
 Das Setup ist derzeit unsigniert. Prüfe die Herkunft und die SHA-256-Prüfsumme.
 Windows x64 und für den ersten Modell-Download eine Internetverbindung sind nötig.
+
+Die [bebilderte Bedienungsanleitung](docs/BEDIENUNG.md) erklärt Overlay, Tasten,
+Sprachbefehle und Einstellungen. Sie liegt auch offline im Installer bei.
 
 ## Lizenz
 

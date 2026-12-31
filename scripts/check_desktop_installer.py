@@ -67,6 +67,9 @@ def main() -> None:
                 raise RuntimeError("Veraltetes Plugin wurde beim Upgrade nicht entfernt.")
             if not (install / "Startanleitung.html").is_file() or not (install / "Lizenzen/Komponenten.md").is_file():
                 raise RuntimeError("Anleitung oder Lizenzhinweise fehlen.")
+            for image in (ROOT / "packaging/windows/Hilfe-Bilder").glob("*.png"):
+                if not (install / "Hilfe-Bilder" / image.name).is_file():
+                    raise RuntimeError(f"Anleitungsbild fehlt: {image.name}")
             local = work / "local"
             profile = local / "KI-Sprachzentrale-Desktop-Daten"
             profile.mkdir(parents=True)
