@@ -1,1 +1,1 @@
-Quellcode-Entwurf ohne Git-Historie. Rechte vor Veröffentlichung prüfen.
+Öffentlicher Quellstand ohne private Git-Historie und lokale Vergleichsdateien.

@@ -46,8 +46,8 @@ GitHub-Actions sind dafür nicht erforderlich.
 Für den Pilot bitte Installation, ersten Download, Mikrofonwahl, eine kurze
 Aufnahme, Vorlesen, Neustart und Deinstallation prüfen. Rückmeldungen mit
 Windows-Version, Modell und Fehlermeldung reichen zunächst aus. Keine privaten
-Diktate oder Zugangsdaten beilegen. Der Nutzer meldete den Test von 0.1.15
-auf einem zweiten PC als erfolgreich. Siehe das Abnahmeprotokoll im Entwicklungsrepository.
+Diktate oder Zugangsdaten beilegen. Der Test von 0.1.15 auf einem zweiten PC
+wurde vom Nutzer als erfolgreich gemeldet.
 
 ## Lizenzhinweise
 
