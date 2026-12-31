@@ -9,7 +9,7 @@ separat heruntergeladen. Die Anleitung liegt in
 
 ## Windows installieren
 
-Im Bereich **Releases** das Pilot-ZIP herunterladen und entpacken.
+Den [Windows-Pilot 0.1.17](https://github.com/NeonViper192/KI-Sprachzentrale-Community/releases/tag/v0.1.17) herunterladen und entpacken.
 Die Startanleitung erklärt Installation, Mikrofonwahl und Modell-Download.
 Das Setup ist derzeit unsigniert. Prüfe die Herkunft und die SHA-256-Prüfsumme.
 Windows x64 und für den ersten Modell-Download eine Internetverbindung sind nötig.
@@ -20,7 +20,7 @@ Für projektspezifische Bestandteile gilt, soweit die nötigen Rechte bestehen,
 die [PolyForm Strict License 1.0.0](LICENSE). Sie erlaubt Nutzung für
 nichtkommerzielle Zwecke nach ihren Bedingungen. Weitergabe und abgeleitete
 Werke sind nicht allgemein gestattet. Für kommerzielle Nutzung oder weitere
-Rechte kann eine gesonderte Vereinbarung angefragt werden. Die Lizenz ist
+Rechte kann über ein GitHub-Issue eine gesonderte Vereinbarung angefragt werden. Die Lizenz ist
 keine Open-Source-Lizenz im Sinne der OSI.
 
 Fremdsoftware und Modelle behalten ihre eigenen Lizenzen. Siehe
