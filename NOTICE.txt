@@ -1,0 +1,27 @@
+KI-Sprachzentrale
+Projektverantwortung und eigene schutzfähige Beiträge
+NeonViper192 (GitHub)
+
+Die Angabe bezeichnet den Projektverantwortlichen unter seinem
+GitHub-Namen. Sie beansprucht keine Urheberschaft an fremden
+Bestandteilen oder an nicht schutzfähigen KI-Ausgaben.
+
+Die PolyForm Strict License 1.0.0 gilt für projektspezifische
+Bestandteile nur insoweit, wie die berechtigte Person entsprechende
+Rechte einräumen kann. Fremdsoftware und separat bezogene Modelle
+unterliegen ihren jeweiligen eigenen Bedingungen. Bestehende
+Urheber- und Lizenzhinweise bleiben erhalten.
+
+Für LGPL-Komponenten dürfen Nutzer die Bibliotheken austauschen und das
+Gesamtwerk zur Fehlersuche bei Änderungen dieser Bibliotheken untersuchen
+und zurückentwickeln. Diese zusätzliche Erlaubnis gilt im für die LGPL
+erforderlichen Umfang und hat insoweit Vorrang vor den Projekteinschränkungen.
+
+For LGPL components, users may replace the libraries and reverse engineer
+the combined work to debug modifications to those libraries. This additional
+permission takes precedence over project restrictions to the extent required
+by the LGPL.
+
+Komponentenhinweise befinden sich im Ordner Lizenzen der Installation.
+Herkunft und Rechte übernommener Bestandteile sind vor öffentlicher
+Weitergabe gesondert zu prüfen.

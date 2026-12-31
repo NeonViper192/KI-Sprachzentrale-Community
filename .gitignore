@@ -1,0 +1,52 @@
+# Python/IDE
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.vscode/
+.idea/
+# Build artifacts
+build/
+dist/
+*.spec
+*.exe
+*.msi
+*.zip
+*.7z
+# Local user data, logs and keys
+user-data/
+settings.json
+*.session
+*.key
+*token*
+logs/
+reports/
+Skriptergebnisse/
+Downloads/
+recordings/
+archive/
+archives/
+transcripts/
+models/
+*.gguf
+*.ggml
+*.bin
+*.wav
+*.mp3
+*.flac
+# Windows
+Thumbs.db
+Desktop.ini
+
+*.egg-info/
+
+build-design.log
+.tools/

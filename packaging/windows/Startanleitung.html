@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KI-Sprachzentrale · Startanleitung</title>
+<style>
+body{font:16px/1.55 system-ui,sans-serif;background:#14171b;color:#edf0f3;max-width:850px;margin:32px auto;padding:0 22px}
+h1,h2{color:#ffcf34;line-height:1.2} a{color:#ffda69} code{background:#282d33;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere}
+section{background:#1d2126;border:1px solid #353a41;border-radius:10px;padding:16px 22px;margin:16px 0}
+li{margin:8px 0} small{color:#bfc7d1} strong{color:#fff}
+</style>
+<h1>KI-Sprachzentrale</h1>
+<p>Startanleitung für den Windows-Kollegentest · Version 0.1.17</p>
+<section>
+<h2>1. Installieren</h2>
+<p>Du brauchst Windows auf einem x64-PC, ein Mikrofon und für die Einrichtung Internet. Plane mindestens 2 GB freien Speicher ein, bei längeren Diktaten oder größeren eigenen Modellen entsprechend mehr.</p>
+<ol>
+<li>Prüfe, ob das Setup aus der vereinbarten Quelle stammt. Vergleiche bei Bedarf die SHA-256-Prüfsumme mit der beiliegenden Datei.</li>
+<li>Öffne das Setup und folge den Windows-Installationsschritten. Die Installation erfolgt für dein Benutzerkonto.</li>
+<li>Starte <strong>KI-Sprachzentrale</strong> über das Desktop-Symbol oder das Startmenü.</li>
+</ol>
+<p>Das Setup ist unsigniert. Falls Windows oder eure IT-Richtlinie die Ausführung blockiert, wende dich an die zuständige IT und prüfe die Herkunft. Sicherheitsrichtlinien nicht umgehen.</p>
+</section>
+<section>
+<h2>2. Whisper einrichten</h2>
+<ol>
+<li>Beim ersten Start öffnet sich <strong>Lokales Whisper einrichten</strong>.</li>
+<li>Wähle bei <strong>CPU-Modell</strong> „base“ für einen kleineren Download oder „small“ für ein größeres Modell. Die Empfehlung berücksichtigt den PC und den freien Speicher.</li>
+<li>Klicke auf <strong>Whisper und Modell herunterladen</strong> und bestätige den Download. Das Programm lädt die CPU-Laufzeit von GitHub und das Modell von Hugging Face. Dafür ist kein API-Schlüssel nötig.</li>
+<li>Warte auf Download und Prüfung. Die Einrichtung speichert die erfolgreich geladenen Pfade automatisch. Schließe das Fenster währenddessen nicht.</li>
+</ol>
+<p>Du hast bereits passende Dateien? Wähle über <strong>Durchsuchen …</strong> die <code>whisper-cli.exe</code> und eine mehrsprachige <code>.bin</code>-Modelldatei aus und klicke <strong>Speichern</strong>. DLLs müssen neben der CLI bleiben. NVIDIA/CUDA ist optional und wird beim Standarddownload nicht eingerichtet.</p>
+</section>
+<section>
+<h2>3. Sprechen und Vorlesen</h2>
+<ol>
+<li>Erlaube Windows den Mikrofonzugriff für Desktop-Apps und wähle in der Sprachzentrale das richtige Mikrofon.</li>
+<li>Starte eine Aufnahme über die rote Aufnahmetaste oder halte <strong>F8</strong> für den Sprachbefehl gedrückt. Lass F8 zum Beenden des Befehls los.</li>
+<li>Kontrolliere den erkannten Text im Transkript. Im Reiter <strong>Vorlesen</strong> kannst du Text mit einer verfügbaren Windows-Stimme wiedergeben.</li>
+<li>Teste bei Bedarf die Lautstärke und das Ausgabegerät. Eigene Piper-Stimmen und optionale lokale KI-Dienste sind separat einzurichten.</li>
+</ol>
+</section>
+<section>
+<h2>4. Wenn etwas nicht klappt</h2>
+<ul>
+<li><strong>Download scheitert</strong> · Internet, Proxy und Unternehmensfilter prüfen. Danach erneut versuchen. Bei HTTP 429 später wiederholen. Alternativ vorhandene geprüfte Whisper-Dateien auswählen.</li>
+<li><strong>Whisper startet nicht</strong> · Prüfe, ob die CLI samt DLLs vorhanden ist. Bei fehlenden Visual-C++-Laufzeitbibliotheken hilft die <a href="https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170">Microsoft-Anleitung</a>. Die IT kann die x64-Laufzeit bereitstellen.</li>
+<li><strong>Kein Mikrofonpegel</strong> · Windows-Einstellungen unter Datenschutz und Sicherheit → Mikrofon öffnen, Desktop-Apps erlauben und das Eingabegerät prüfen.</li>
+<li><strong>Kein Ton</strong> · Windows-Ausgabegerät und Lautstärke prüfen. Im Reiter Vorlesen eine installierte Stimme auswählen.</li>
+<li><strong>Fehler melden</strong> · Notiere Versionsnummer, Windows-Version, gewähltes Modell, den Arbeitsschritt und die Fehlermeldung. Sende Diktate oder Aufnahmen nur mit ausdrücklicher Zustimmung mit.</li>
+</ul>
+</section>
+<section>
+<h2>Datenschutz und Deinstallation</h2>
+<p>Die Testbedingungen stehen in Testlizenz.txt im Programmordner. Rechte an Fremdkomponenten bleiben unberührt.</p>
+<p>Die Spracherkennung läuft lokal. Modell-Downloads benötigen eine Internetverbindung. Optionale KI- und Sprachbefehlsfunktionen können die von dir eingerichteten Dienste oder Anwendungen verwenden. Prüfe deren Ziele vor der Nutzung.</p>
+<p>Das Datenprofil liegt unter <code>%LOCALAPPDATA%\KI-Sprachzentrale-Desktop-Daten</code>. Die Windows-Deinstallation entfernt die Anwendung. Persönliche Diktate und Modelle bleiben im Datenprofil erhalten. Sichere benötigte Daten vor einer manuellen Bereinigung.</p>
+<p>Komponentenhinweise findest du im Programmordner unter <code>Lizenzen</code>. Die Projektlizenz und Urheberhinweise liegen unter Lizenzen. Die Nutzung richtet sich nach der Projektlizenz und den jeweiligen Fremdlizenzen.</p>
+</section>
+<small>KI-Sprachzentrale · Lokale Windows-Anwendung</small>
+</html>

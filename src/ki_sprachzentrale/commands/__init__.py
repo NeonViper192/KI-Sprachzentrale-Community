@@ -1,0 +1,1 @@
+"""Anpassbare Sprachbefehle (geplant)."""

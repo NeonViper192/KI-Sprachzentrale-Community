@@ -1,0 +1,16 @@
+name: Verbesserung vorschlagen
+description: Eine Idee zur Bedienung oder Funktion teilen
+title: "[Vorschlag] "
+body:
+  - type: textarea
+    id: usecase
+    attributes:
+      label: Was möchtest du erreichen?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Was würde dir dabei helfen?
+    validations:
+      required: true

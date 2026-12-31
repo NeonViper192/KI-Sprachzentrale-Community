@@ -1,0 +1,31 @@
+name: Fehler melden
+description: Einen reproduzierbaren Fehler beschreiben
+title: "[Fehler] "
+body:
+  - type: markdown
+    attributes:
+      value: Bitte keine privaten Diktate, Aufnahmen oder Zugangsdaten veröffentlichen.
+  - type: input
+    id: version
+    attributes:
+      label: Version der Sprachzentrale
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows-Version
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Schritte zum Nachstellen
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Erwartetes und tatsächliches Ergebnis
+    validations:
+      required: true

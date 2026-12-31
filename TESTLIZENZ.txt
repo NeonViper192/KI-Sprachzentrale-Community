@@ -1,0 +1,16 @@
+﻿KI-Sprachzentrale – Lizenzhinweise
+
+Für projektspezifische Bestandteile gilt die PolyForm Strict License
+1.0.0, soweit die erforderlichen Rechte eingeräumt werden können.
+Der vollständige englische Lizenztext liegt als Lizenzen/Projektlizenz.md
+bei. Maßgeblich ist dieser Text.
+
+Nichtkommerzielle Nutzung ist nach Maßgabe der Lizenz erlaubt.
+Die Lizenz gestattet keine Weiterverteilung oder Erstellung abgeleiteter
+Werke. Für kommerzielle Nutzung, Weitergabe oder Änderungen ist eine
+gesonderte Erlaubnis der jeweiligen Berechtigten erforderlich.
+Die Lizenz enthält Ausnahmen für bestimmte Organisationen sowie
+gesetzlich erlaubte Nutzungen bleiben unberührt.
+
+Für Fremdsoftware und Modelle gelten deren eigene Lizenzen.
+Die deutschen Hinweise sind eine Zusammenfassung des Lizenztexts.
